@@ -6,7 +6,7 @@ int main(){
         cin>>a;
         cout<<"enter b: ";
         cin>>b
-     cout<<"addition"<<a+b<<endl;
-     cout<<"sub"<<a-b<<endl;
+     cout<<"multi"<<a*b<<endl;
+     cout<<"div"<<a/b<<endl;
      return 0;
 }
